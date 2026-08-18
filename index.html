@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Prototipo de propuesta comercial, no es el sitio publicado de la empresa:
+     no debe ser indexado ni aparecer en buscadores. -->
+<meta name="robots" content="noindex, nofollow">
+<title>G.S.V. Agro — Piensos, aves, semillas y abonos en Vilasantar (A Coruña)</title>
+<meta name="description" content="G.S.V. Agro S.L., en Vilasantar (A Coruña). Venta al por mayor y al por menor de piensos, pollitos y gallinas ponedoras, semillas de huerta, patata de siembra, abonos, fitosanitarios, cereales y forrajes. En el sector desde 1970.">
+<script>
+/* Tema sin parpadeo: elección manual guardada > horario local del navegador
+   (oscuro de 18:00 a 23:59). Mismo criterio que projetos/idaitech-site
+   (lib/theme-script.ts) — nunca geolocalización por IP. */
+(function () {
+  try {
+    var stored = localStorage.getItem('theme');
+    var theme = stored === 'light' || stored === 'dark'
+      ? stored
+      : (new Date().getHours() >= 18 ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  } catch (e) {}
+})();
+</script>
+<style>
+/* Fuentes servidas desde el propio proyecto (no desde Google): la presentacion
+   es presencial y la conexion en el rural puede fallar — sin esto, el prototipo
+   caeria a una tipografia del sistema justo delante del cliente. */
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Fraunces-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Fraunces-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/Fraunces-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/Fraunces-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/SourceSans3-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/SourceSans3-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/SourceSans3-500-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/SourceSans3-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/SourceSans3-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/SourceSans3-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/SourceSans3-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/SourceSans3-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- tokens ---------- */
+:root {
+  /* escala de espaciado: múltiplos de 4, nada elegido "a ojo" */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+
+  --r-sm: 8px; --r-md: 14px; --r-lg: 24px; --r-full: 999px;
+
+  /* medidas direto do logo real (propostas/gsv-agro/img/gsv-agro-logo.png,
+     amostragem de pixel) — não são cores "de catálogo", são a marca real */
+  --ink-800: #2d2c2f; --ink-600: #4b494c;
+  --orange-700: #a8532b; --orange-600: #c86839;
+  --orange-400: #e2884f; --orange-300: #eda875;
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+/* claro: blanco real de la marca (logo confirmado) — antes era crema/verde
+   genérico de plantilla "rural", ahora sigue el negro+naranja+blanco real
+   de G.S.V. Agro */
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-alt: #f5f4f2;
+  --surface: #ffffff;
+  --fg: var(--ink-800);
+  --fg-muted: #6f6d70;
+  --border: #e6e4e1;
+  --brand: var(--orange-600);
+  --brand-strong: var(--orange-700);
+  --accent: var(--orange-600);
+  /* el naranja base queda en 3,8:1 sobre blanco — por debajo del 4,5:1 que
+     pide texto pequeño (misma lógica que ya había con el dorado antes),
+     así que el texto usa el tono más oscuro */
+  --accent-text: var(--orange-700);
+  --btn-bg: var(--orange-600);
+  --btn-bg-hover: var(--orange-700);
+  --btn-fg: #ffffff;
+  --shadow-sm: 0 1px 2px rgba(30,28,26,.08), 0 2px 8px rgba(30,28,26,.06);
+  --shadow-md: 0 8px 24px rgba(30,28,26,.12);
+  --overlay: linear-gradient(180deg, rgba(45,44,47,.05), rgba(45,44,47,.45));
+}
+
+[data-theme="dark"] {
+  --bg: #141312;
+  --bg-alt: #1c1a18;
+  --surface: #201e1c;
+  --fg: #f2efe9;
+  --fg-muted: #b3aea8;
+  --border: #332f2c;
+  --brand: var(--orange-400);
+  --brand-strong: var(--orange-300);
+  --accent: var(--orange-400);
+  --accent-text: var(--orange-400);
+  --btn-bg: var(--orange-400);
+  --btn-bg-hover: var(--orange-300);
+  --btn-fg: #141312;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  --shadow-md: 0 10px 30px rgba(0,0,0,.5);
+  --overlay: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.65));
+}
+
+/* ---------- base ---------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; margin: 0; letter-spacing: -.01em; }
+h1 { font-size: clamp(32px, 5.6vw, 58px); font-weight: 700; }
+h2 { font-size: clamp(26px, 3.6vw, 40px); font-weight: 600; }
+h3 { font-size: 21px; font-weight: 600; }
+p { margin: 0; }
+
+.wrap { width: min(1140px, 100% - var(--s-6)); margin-inline: auto; }
+.section { padding-block: var(--s-9); }
+.section--alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+
+.eyebrow {
+  font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent-text); margin-bottom: var(--s-3);
+}
+.lead { color: var(--fg-muted); font-size: clamp(17px, 2vw, 19px); }
+
+/* ---------- botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: 52px; padding: var(--s-3) var(--s-5);
+  border-radius: var(--r-full); border: 1px solid transparent;
+  font-family: var(--font-body); font-size: 17px; font-weight: 600;
+  text-decoration: none; cursor: pointer;
+  transition: transform .18s var(--ease), background-color .18s var(--ease), box-shadow .18s var(--ease);
+}
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn--primary { background: var(--btn-bg); color: var(--btn-fg); box-shadow: var(--shadow-sm); }
+.btn--primary:hover { background: var(--btn-bg-hover); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.btn--ghost { background: transparent; color: var(--fg); border-color: var(--border); }
+.btn--ghost:hover { border-color: var(--brand); color: var(--brand); transform: translateY(-2px); }
+.btn--sm { min-height: 44px; padding: var(--s-2) var(--s-4); font-size: 15px; }
+
+:where(a, button):focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 3px; border-radius: var(--r-sm);
+}
+
+/* ---------- cabecera ---------- */
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.header__inner { display: flex; align-items: center; gap: var(--s-4); min-height: 72px; }
+.brand { display: flex; align-items: center; gap: var(--s-3); text-decoration: none; margin-right: auto; }
+/* logo real tiene tinta negra pensada para fondo claro — en el tema dark
+   se cambia por la variante con la tinta clara (mismas formas, ver
+   scripts/logo-variante-escura.py), nunca se filtra/invierte la imagen */
+.brand__logo { height: 34px; width: auto; display: block; }
+.brand__logo--dark { display: none; }
+[data-theme="dark"] .brand__logo--light { display: none; }
+[data-theme="dark"] .brand__logo--dark { display: block; }
+.nav { display: flex; gap: var(--s-5); }
+.nav a { text-decoration: none; font-weight: 500; font-size: 16px; color: var(--fg-muted); padding-block: var(--s-2); }
+.nav a:hover { color: var(--brand); }
+.icon-btn {
+  width: 44px; height: 44px; flex: none; display: grid; place-items: center;
+  border-radius: var(--r-full); border: 1px solid var(--border);
+  background: transparent; color: var(--fg); cursor: pointer;
+  transition: border-color .18s var(--ease), color .18s var(--ease);
+}
+.icon-btn:hover { border-color: var(--brand); color: var(--brand); }
+.icon-btn svg { width: 20px; height: 20px; }
+[data-theme="light"] .icon-moon { display: none; }
+[data-theme="dark"] .icon-sun { display: none; }
+
+/* ---------- hero ---------- */
+.hero { padding-block: var(--s-8) var(--s-9); position: relative; overflow: hidden; }
+/* el degradado tiene que apagarse antes del borde de la caja: si no, se ve
+   el rectángulo como un corte recto de color (pasó y se vio en la captura) */
+.hero::before {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(60% 75% at 10% 22%, color-mix(in srgb, var(--brand) 13%, transparent), transparent 68%);
+  pointer-events: none;
+}
+/* áreas nombradas (no solo 2 columnas) para poder reordenar en móvil sin
+   tocar el DOM: la imagen entra entre intro y extra, no queda "cayendo"
+   después de todo el bloque de texto */
+.hero__grid {
+  position: relative; display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  grid-template-areas: "intro media" "extra media";
+  column-gap: var(--s-8); row-gap: 0;
+  align-items: center;
+}
+.hero__intro { grid-area: intro; }
+.hero__extra { grid-area: extra; }
+.hero h1 { margin-bottom: var(--s-4); }
+.hero h1 em { font-style: normal; color: var(--brand); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-6); }
+.hero__note { margin-top: var(--s-4); font-size: 15px; color: var(--fg-muted); }
+
+.facts { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid var(--border); }
+.fact { display: flex; align-items: center; gap: var(--s-2); font-size: 15px; color: var(--fg-muted); }
+.fact svg { width: 18px; height: 18px; color: var(--brand); flex: none; }
+.fact strong { color: var(--fg); font-weight: 600; }
+
+.hero__media { position: relative; }
+.hero__media img {
+  width: 100%; height: clamp(300px, 46vw, 480px); object-fit: cover;
+  border-radius: var(--r-lg); box-shadow: var(--shadow-md);
+}
+.seal {
+  position: absolute; left: -18px; bottom: -22px;
+  width: 124px; height: 124px; border-radius: var(--r-full);
+  background: var(--surface); border: 2px solid var(--accent); color: var(--accent);
+  display: grid; place-content: center; text-align: center;
+  transform: rotate(-7deg); box-shadow: var(--shadow-md);
+}
+.seal span { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; }
+.seal strong { display: block; font-family: var(--font-display); font-size: 34px; font-weight: 700; line-height: 1; margin-top: 2px; }
+.seal small { display: block; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; margin-top: 4px; color: var(--fg-muted); }
+.media-credit { margin-top: var(--s-3); font-size: 13px; color: var(--fg-muted); text-align: right; }
+
+/* separador con silueta de campo — firma visual propia, no adorno genérico */
+.divider { display: block; width: 100%; height: 56px; color: var(--bg-alt); }
+
+/* ---------- productos ---------- */
+.grid-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); margin-top: var(--s-7); }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md);
+  overflow: hidden; box-shadow: var(--shadow-sm);
+  transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease);
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--brand) 45%, var(--border)); }
+.card__img { position: relative; aspect-ratio: 16/10; overflow: hidden; }
+.card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s var(--ease); }
+.card:hover .card__img img { transform: scale(1.08); }
+/* el motivo de esta foto está en la parte baja del encuadre */
+.card__img--low img { object-position: center 72%; }
+.card__img::after { content: ""; position: absolute; inset: 0; background: var(--overlay); opacity: .35; }
+.card__body { padding: var(--s-5); }
+.card__body h3 { margin-bottom: var(--s-2); }
+.card__body p { color: var(--fg-muted); font-size: 16px; }
+.note { margin-top: var(--s-5); font-size: 14px; color: var(--fg-muted); }
+
+/* ---------- quiénes somos ---------- */
+.about-head { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-7); align-items: end; }
+.about-head p { color: var(--fg-muted); }
+
+/* ---------- dos públicos ---------- */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-5); margin-top: var(--s-7); }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: var(--s-6); }
+.panel__tag {
+  display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--btn-fg); background: var(--btn-bg); border-radius: var(--r-full); padding: 4px 12px; margin-bottom: var(--s-4);
+}
+.panel h3 { margin-bottom: var(--s-3); }
+.panel p { color: var(--fg-muted); }
+
+/* ---------- pedido ---------- */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); margin-top: var(--s-7); counter-reset: step; }
+.step { position: relative; padding-top: var(--s-6); border-top: 3px solid var(--border); }
+.step::before {
+  counter-increment: step; content: counter(step);
+  position: absolute; top: -22px; left: 0;
+  width: 40px; height: 40px; border-radius: var(--r-full);
+  background: var(--bg); border: 3px solid var(--brand); color: var(--brand);
+  display: grid; place-items: center; font-family: var(--font-display); font-weight: 700; font-size: 18px;
+}
+.section--alt .step::before { background: var(--bg-alt); }
+.step h3 { margin-bottom: var(--s-2); }
+.step p { color: var(--fg-muted); font-size: 16px; }
+
+.qa { margin-top: var(--s-7); display: grid; gap: var(--s-4); }
+.qa__item { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--r-sm); padding: var(--s-5); }
+.qa__item h3 { font-size: 18px; margin-bottom: var(--s-2); }
+.qa__item p { color: var(--fg-muted); font-size: 16px; }
+
+/* ---------- contacto ---------- */
+.contact { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--s-8); align-items: start; }
+.contact__list { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; gap: var(--s-5); }
+.contact__list li { display: flex; gap: var(--s-4); align-items: flex-start; }
+.contact__icon { width: 44px; height: 44px; flex: none; border-radius: var(--r-full); background: color-mix(in srgb, var(--brand) 14%, transparent); color: var(--brand); display: grid; place-items: center; }
+.contact__icon svg { width: 20px; height: 20px; }
+.contact__label { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-muted); }
+.contact__value { font-family: var(--font-display); font-size: 22px; font-weight: 600; text-decoration: none; }
+.contact__value:hover { color: var(--brand); }
+.contact__value--sm { font-size: 19px; }
+.contact__card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: var(--s-6); box-shadow: var(--shadow-sm); }
+.contact__card h3 { margin-bottom: var(--s-3); }
+.contact__card p { color: var(--fg-muted); margin-bottom: var(--s-5); }
+.contact__card .btn { width: 100%; }
+.contact__card .btn + .btn { margin-top: var(--s-3); }
+
+/* ---------- pie ---------- */
+.footer { background: var(--bg-alt); border-top: 1px solid var(--border); padding-block: var(--s-7); font-size: 15px; color: var(--fg-muted); }
+.footer__top { display: flex; flex-wrap: wrap; gap: var(--s-5); justify-content: space-between; align-items: flex-start; }
+.footer__logo { height: 28px; margin-bottom: var(--s-3); }
+.footer__legal { margin-top: var(--s-6); padding-top: var(--s-5); border-top: 1px solid var(--border); font-size: 13px; }
+.proto {
+  display: inline-flex; align-items: center; gap: var(--s-2); margin-top: var(--s-3);
+  font-size: 12px; letter-spacing: .04em; color: var(--fg-muted);
+  border: 1px dashed var(--border); border-radius: var(--r-full); padding: 6px 12px;
+}
+.proto span { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; }
+
+/* llamada flotante — el CTA vuelve a estar al alcance en cualquier punto del scroll */
+.call-float {
+  position: fixed; right: var(--s-5); bottom: var(--s-5); z-index: 60;
+  display: none; align-items: center; gap: var(--s-2);
+  background: var(--btn-bg); color: var(--btn-fg);
+  border-radius: var(--r-full); padding: var(--s-3) var(--s-5); min-height: 52px;
+  font-weight: 600; text-decoration: none; box-shadow: var(--shadow-md);
+}
+.call-float svg { width: 20px; height: 20px; }
+
+/* ---------- animación de entrada ---------- */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1000px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "intro" "media" "extra";
+    row-gap: var(--s-7);
+  }
+  .grid-cards { grid-template-columns: repeat(2, 1fr); }
+  .contact { grid-template-columns: 1fr; gap: var(--s-6); }
+  .about-head { grid-template-columns: 1fr; gap: var(--s-5); align-items: start; }
+}
+@media (max-width: 860px) {
+  .nav { display: none; }
+  .header__cta { display: none; }
+  .call-float { display: inline-flex; }
+}
+@media (max-width: 680px) {
+  body { font-size: 16px; }
+  .section { padding-block: var(--s-8); }
+  .grid-cards, .split, .steps { grid-template-columns: 1fr; }
+  .steps { gap: var(--s-7); }
+  .hero__actions .btn { width: 100%; }
+  /* en móvil el sello pisaba el pie de foto: se sube a la esquina de la imagen */
+  .seal { width: 92px; height: 92px; left: auto; right: -6px; top: -14px; bottom: auto; }
+  .seal strong { font-size: 26px; }
+  .media-credit { text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top">
+      <img class="brand__logo brand__logo--light" src="img/gsv-agro-logo.png" alt="G.S.V. Agro" width="1011" height="288">
+      <img class="brand__logo brand__logo--dark" src="img/gsv-agro-logo-dark.png" alt="G.S.V. Agro" width="1011" height="288">
+    </a>
+
+    <nav class="nav" aria-label="Secciones">
+      <a href="#productos">Productos</a>
+      <a href="#negocio">Quiénes somos</a>
+      <a href="#pedido">Cómo pedir</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+
+    <a class="btn btn--primary btn--sm header__cta" href="tel:900000000">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.8 2Z"/></svg>
+      900 00 00 00
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__intro">
+        <p class="eyebrow">Vilasantar · Comarca de Betanzos · A Coruña</p>
+        <h1>Pienso, pollitos, semilla y abono para el campo gallego. <em>Desde 1970.</em></h1>
+        <p class="lead">
+          Vendemos al por mayor y al por menor: piensos y forrajes, pollitos y gallinas ponedoras,
+          semillas de huerta y patata de siembra, abonos, fitosanitarios y cereales.
+          Díganos qué necesita y en qué cantidad.
+        </p>
+      </div>
+
+      <div class="hero__extra">
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="tel:900000000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.8 2Z"/></svg>
+            Llamar al 900 00 00 00
+          </a>
+          <a class="btn btn--ghost" href="mailto:info@ejemplo.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            Escribir un correo
+          </a>
+        </div>
+        <p class="hero__note">Consulte precio y disponibilidad del producto y la cantidad que necesita.</p>
+
+        <div class="facts">
+          <span class="fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            En el sector <strong>desde 1970</strong>
+          </span>
+          <span class="fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 12 3l9 5.5v7L12 21l-9-5.5Z"/><path d="M3 8.5 12 14l9-5.5M12 14v7"/></svg>
+            <strong>Al por mayor y al por menor</strong>
+          </span>
+          <span class="fact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong>Vilasantar</strong>, A Coruña
+          </span>
+        </div>
+      </div>
+
+      <div class="hero__media">
+        <img src="img/hero-pasto.jpg" width="1800" height="1200"
+             alt="Fotografía ilustrativa: ganado pastando en una pradera con niebla.">
+        <div class="seal" aria-hidden="true">
+          <span>Desde</span>
+          <strong>1970</strong>
+          <small>en el campo</small>
+        </div>
+        <p class="media-credit">Fotografía ilustrativa del sector, no del almacén.</p>
+      </div>
+    </div>
+  </section>
+
+  <svg class="divider" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="currentColor" d="M0 36c120-14 240-22 360-14s240 30 360 26 240-30 360-32 240 12 360 18v22H0Z"/>
+  </svg>
+
+  <!-- ===== PRODUCTOS ===== -->
+  <section class="section section--alt" id="productos">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Lo que vendemos</p>
+        <h2>Todo el año, para la explotación y para la casa</h2>
+        <p class="lead" style="max-width:62ch;margin-top:var(--s-4)">
+          Seis familias de producto, en las cantidades que le hagan falta.
+          Si busca algo que no ve aquí, pregúntenos por teléfono.
+        </p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card reveal">
+          <div class="card__img"><img src="img/piensos.jpg" width="1200" height="675" alt="Fotografía ilustrativa: vacas frisonas pastando." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Piensos para animales</h3>
+            <p>Alimentación para ganado y para aves, en la cantidad que necesite.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__img"><img src="img/aves.jpg" width="1200" height="1600" alt="Fotografía ilustrativa: pollitos recién nacidos." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Pollitos y gallinas ponedoras</h3>
+            <p>Aves de corral para quien empieza un gallinero o quiere renovarlo.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__img"><img src="img/semillas.jpg" width="1200" height="900" alt="Fotografía ilustrativa: huerta con hileras de hortalizas." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Semillas de hortalizas</h3>
+            <p>Semilla de huerta para la temporada, del huerto familiar a la finca.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__img card__img--low"><img src="img/patata.jpg" width="1200" height="1800" alt="Fotografía ilustrativa: patatas recién sacadas de la tierra." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Patata de siembra</h3>
+            <p>Patata para plantar, cuando llega la época de sembrar.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__img"><img src="img/abonos.jpg" width="1200" height="800" alt="Fotografía ilustrativa: tractor tratando un campo de cultivo." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Abonos y fitosanitarios</h3>
+            <p>Abonos, fertilizantes, agroquímicos e insecticidas para el cultivo.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__img"><img src="img/cereales.jpg" width="1200" height="675" alt="Fotografía ilustrativa: campo segado con rollos de paja." loading="lazy"></div>
+          <div class="card__body">
+            <h3>Cereales y forrajes</h3>
+            <p>Cereal y forraje para completar la ración del ganado.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="note">Las fotografías de esta página ilustran las categorías de producto; no son imágenes del almacén ni de artículos concretos en stock.</p>
+    </div>
+  </section>
+
+  <!-- ===== QUIÉNES SOMOS ===== -->
+  <section class="section" id="negocio">
+    <div class="wrap">
+      <div class="about-head reveal">
+        <div>
+          <p class="eyebrow">Quiénes somos</p>
+          <h2>Medio siglo largo vendiendo al campo de la comarca</h2>
+        </div>
+        <p class="lead">
+          El negocio viene de 1970. La sociedad actual, <strong>G.S.V. Agro S.L.</strong>, se constituyó en 2014
+          y trabaja desde Lugar Foro, en Vilasantar, en plena comarca de Betanzos. Atendemos sobre todo a
+          agricultores y ganaderos de la zona y del resto de Galicia.
+        </p>
+      </div>
+
+      <div class="split">
+        <div class="panel reveal">
+          <span class="panel__tag">Al por mayor</span>
+          <h3>Para explotaciones agrícolas y ganaderas</h3>
+          <p>Pedidos de volumen de pienso, cereal, forraje y abono. Díganos producto y cantidad y le confirmamos qué podemos servirle.</p>
+        </div>
+        <div class="panel reveal">
+          <span class="panel__tag">Al por menor</span>
+          <h3>Para la huerta y el gallinero de casa</h3>
+          <p>También vendemos en cantidad pequeña: un saco de pienso, semilla para la huerta, unas ponedoras. No hace falta ser profesional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CÓMO PEDIR ===== -->
+  <section class="section section--alt" id="pedido">
+    <div class="wrap">
+      <div class="reveal" style="max-width:64ch">
+        <p class="eyebrow">Cómo pedir</p>
+        <h2>Tres pasos, y por teléfono se resuelve</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <h3>Llame o escriba</h3>
+          <p>Al 900 00 00 00 o a info@ejemplo.com. Es la vía más directa para preguntar.</p>
+        </div>
+        <div class="step reveal">
+          <h3>Diga qué necesita</h3>
+          <p>Producto y cantidad. Si no está seguro de cuál le conviene, cuéntenos para qué es.</p>
+        </div>
+        <div class="step reveal">
+          <h3>Confirme y cierre el pedido</h3>
+          <p>Antes de cerrar nada se confirma con usted la disponibilidad y cómo lo recibe.</p>
+        </div>
+      </div>
+
+      <div class="qa">
+        <div class="qa__item reveal">
+          <h3>¿Por qué no hay precios en la página?</h3>
+          <p>Porque cambian según el producto, la cantidad y la temporada. Lo más rápido y lo más fiable es preguntarlo por teléfono antes de pedir.</p>
+        </div>
+        <div class="qa__item reveal">
+          <h3>¿Hay que comprar mucha cantidad?</h3>
+          <p>No. Vendemos al por mayor y al por menor: lo mismo servimos una explotación que a quien quiere un saco de pienso o semilla para su huerta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section" id="contacto">
+    <div class="wrap contact">
+      <div class="reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2>Hablamos y le decimos qué tenemos</h2>
+
+        <ul class="contact__list">
+          <li>
+            <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.8 2Z"/></svg></span>
+            <span>
+              <span class="contact__label">Teléfono</span><br>
+              <a class="contact__value" href="tel:900000000">900 00 00 00</a>
+            </span>
+          </li>
+          <li>
+            <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+            <span>
+              <span class="contact__label">Correo</span><br>
+              <a class="contact__value contact__value--sm" href="mailto:info@ejemplo.com">info@ejemplo.com</a>
+            </span>
+          </li>
+          <li>
+            <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span>
+              <span class="contact__label">Dónde estamos</span><br>
+              <span class="contact__value contact__value--sm">Vilasantar, A Coruña</span><br>
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact__card reveal">
+        <h3>¿Le llamamos o llama usted?</h3>
+        <p>Lo más rápido es el teléfono: en la misma llamada le decimos qué hay y qué cantidad podemos servirle.</p>
+        <a class="btn btn--primary" href="tel:900000000">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.8 2Z"/></svg>
+          Llamar al 900 00 00 00
+        </a>
+        <a class="btn btn--ghost" href="mailto:info@ejemplo.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          Escribir un correo
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <img class="brand__logo brand__logo--light footer__logo" src="img/gsv-agro-logo.png" alt="G.S.V. Agro S.L." width="1011" height="288">
+        <img class="brand__logo brand__logo--dark footer__logo" src="img/gsv-agro-logo-dark.png" alt="G.S.V. Agro S.L." width="1011" height="288">
+        <p>Piensos, aves, semillas, abonos, cereales y forrajes.<br>Vilasantar, A Coruña.</p>
+      </div>
+      <div>
+        <p><a href="tel:900000000" style="font-weight:600;text-decoration:none">900 00 00 00</a></p>
+        <p><a href="mailto:info@ejemplo.com" style="font-weight:600;text-decoration:none">info@ejemplo.com</a></p>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <p class="proto"><span aria-hidden="true"></span> Prototipo de demostración — propuesta de idaiTech. Contenido pendiente de validación por G.S.V. Agro S.L.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="call-float" href="tel:900000000" aria-label="Llamar al 900 00 00 00">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.8 2Z"/></svg>
+  Llamar
+</a>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-in');
+      io.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+  items.forEach(function (el, i) {
+    el.style.transitionDelay = (i % 3) * 70 + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
